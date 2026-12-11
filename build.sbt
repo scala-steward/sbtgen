@@ -168,7 +168,7 @@ lazy val `sbt-izumi` = (project in file("sbt/sbt-izumi"))
     libraryDependencies ++= sbtPlugins(
       Def.setting(Seq(
         // https://github.com/scoverage/sbt-scoverage
-        "org.scoverage" % "sbt-scoverage" % "2.4.4",
+        "org.scoverage" % "sbt-scoverage" % "2.4.5",
 
         // http://www.scala-sbt.org/sbt-pgp/
         "com.github.sbt" % "sbt-pgp" % "2.3.2",
